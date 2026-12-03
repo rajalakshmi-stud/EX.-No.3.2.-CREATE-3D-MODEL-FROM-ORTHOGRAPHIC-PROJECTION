@@ -37,11 +37,11 @@ To create a 3D model from given orthographic projection.
 8.	After finishing the model convert to drawing sheet per  ISO standard.
 
 ![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
-
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
+ 
 
 ## OUTPUT:
+<img width="940" height="657" alt="image" src="https://github.com/user-attachments/assets/5e87768a-c67b-4ef4-b11d-ffb91c5643d5" />
+
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
